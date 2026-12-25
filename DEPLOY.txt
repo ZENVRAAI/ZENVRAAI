@@ -1,0 +1,35 @@
+ZENVRA AI TRADING DESK (v41) — DEPLOY (5 minutes, free)
+
+The app must be served over HTTPS. Installing it and offline use both require HTTPS.
+Opening index.html from your file manager does NOT work as an installed app.
+
+OPTION A — Netlify Drop (easiest)
+  1. Unzip this package. You should see index.html, sw.js, manifest.webmanifest, icons/ and _headers.
+  2. Go to app.netlify.com/drop and drag the UNZIPPED FOLDER onto the page.
+  3. Netlify gives you an https://<name>.netlify.app address. Open it.
+
+OPTION B — Cloudflare Pages
+  1. Create a project, choose "Upload assets", and upload the unzipped folder.
+  2. Open the https://<project>.pages.dev address.
+
+OPTION C — GitHub Pages
+  1. Create a repository and upload the files (keep the icons/ folder and _headers).
+  2. Settings > Pages > Deploy from branch > main / root.
+
+INSTALL ON YOUR PHONE
+  Android Chrome: open the address, menu (three dots) > "Install app".
+  iPhone Safari:  Share > "Add to Home Screen".
+  Desktop Chrome/Edge: install icon in the address bar.
+
+FIRST RUN
+  The app downloads public Binance data. No keys are needed. Keep it open while it scans.
+  The Strategy Lab and the Brain backtest need the app open for the whole run.
+
+UPDATES
+  Replace the files, then open the app. A "reload to apply" notice appears when a new version is ready.
+
+NOT INCLUDED HERE
+  The optional news and whale edge service (edge/worker.mjs) is in the source package.
+  Journal and settings live in this browser's address. Export a backup before moving to a new address.
+
+Paper trading only. No real orders are placed. Not financial advice.
